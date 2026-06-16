@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://noxtiz.com" target="_blank">Portfolio</a> |
   <a href="https://github.com/laflamics" target="_blank">GitHub</a> |
-  <a href="https://linkedin.com" target="_blank">LinkedIn</a>
 </p>
 
 ---
